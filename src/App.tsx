@@ -7,7 +7,7 @@ import Documents from '@pages/documents';
 import Dashboard from '@pages/dashboard';
 import Layout from '@lib/layout';
 
-export default function App() {
+const App = () => {
   return (
     <NotificationsProvider>
       {/* Provides global news state to the entire app */}
@@ -26,3 +26,4 @@ export default function App() {
     </NotificationsProvider>
   );
 }
+export default App;
